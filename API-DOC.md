@@ -1,6 +1,6 @@
 ## Create Comment
 
-### /comment/create/
+### POST /comment/create/
 ```javascript
 {
   "owner": "scalecube",
@@ -11,6 +11,23 @@
 }
 ```
 
-Status Update
+## Status Update
+
+### POST /pulls/status/update
+
+```javascript
+{
+  "owner" : "scalecube", "repo": "github-gateway", "pr_number":1, "sha":"81337af0a11xxxxxxxxxxxxx964c9",
+  "statuses": [{
+    "name" : "integration-testing",
+    "status": "pending",
+    "message"  : "initializing integration-testing"
+  },{
+    "name" : "performance-testing",
+    "status": "pending",
+    "message"  : "initializing performance-testing"
+  }]
+}
+```
 
 Create Web-Hook
