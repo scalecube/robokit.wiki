@@ -17,7 +17,7 @@
 
 ```javascript
 {
-  "owner" : "scalecube", "repo": "github-gateway", "pr_number":1, "sha":"81337af0a11xxxxxxxxxxxxx964c9",
+  "owner" : "scalecube", "repo": "github-gateway", "pr_number":1, "sha":"8133c9...",
   "statuses": [{
     "name" : "integration-testing",
     "status": "pending",
