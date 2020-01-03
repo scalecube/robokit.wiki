@@ -30,4 +30,14 @@
 }
 ```
 
-Create Web-Hook
+## Create Web-Hook
+
+### POST /webhooks/create
+
+```javascript
+{
+  "owner": "scalecube",
+  "repo": "github-gateway",
+  "url":"http://my-server:port/any/path"
+}
+```
