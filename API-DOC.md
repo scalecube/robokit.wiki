@@ -41,3 +41,7 @@
   "url":"http://my-server:port/any/path"
 }
 ```
+
+## Get Trace data
+
+### GET /traces/get/:owner/:repo/:sha
