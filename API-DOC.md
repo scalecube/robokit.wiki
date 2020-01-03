@@ -42,6 +42,28 @@
 }
 ```
 
+## Add trace data
+
+### POST /traces/add
+
+```javascript
+{
+  "owner": "scalecube", "repo": "github-gateway", "sha": "0b654e...",
+  "traces": [{
+    "name" : "1",
+    "type" : "scatter",
+    "group": "latency",
+    "x" : [ 1, 2 ],
+    "y" : [ 4085252095, 4146069503]
+  },{
+    "name" : "2",
+    "type" : "scatter",
+    "group": "throughput",
+    "x" : [ 1, 2],
+    "y" : [ 408525209, 414669503]
+  }]
+}
+```
 ## Get Trace data
 
 ### GET /traces/get/:owner/:repo/:sha
