@@ -45,3 +45,5 @@
 ## Get Trace data
 
 ### GET /traces/get/:owner/:repo/:sha
+
+### GET /traces/get/:owner/:repo/:sha/:filter
