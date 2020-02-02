@@ -1,6 +1,35 @@
+## Ping
+
+### GET /server/ping/
+
+---
+
+## Pipeline Notifications
+
+### POST /pipeline/notifications/
+```javascript
+{ 
+	"owner":"scalecube",
+	"repo":"github-gateway",
+	"branch_name":"develop",
+	"sha":"b4c13a4356d495af168069fa6691d871d5f32f65",
+	"is_pull_request":false,
+	"check_run_name":"Robo-Kit Deploy",
+	"conclusion":"success",
+	"status":"completed",
+	"action":"completed",
+	"namespace":"scalecube-github-gateway-develop",
+	"pipeline_callback":"https://scalecube-github-gateway-develop.exchange.om2.com/pipeline/notifications/",
+	"labeled":false,
+	"action_type":"deploy"
+}
+```
+
+---
+
 ## Create Comment
 
-### POST /comment/create/
+### POST /comment/:owner/:repo/
 ```javascript
 {
   "owner": "scalecube",
@@ -11,9 +40,11 @@
 }
 ```
 
+---
+
 ## Status Update
 
-### POST /pulls/status/update
+### POST /checks/status/:owner/:repo/:sh
 
 ```javascript
 {
@@ -30,6 +61,8 @@
 }
 ```
 
+---
+
 ## Create Web-Hook
 
 ### POST /webhooks/create
@@ -41,34 +74,6 @@
   "url":"http://my-server:port/any/path"
 }
 ```
-
-## Add trace data
-
-### POST /traces/add
-
-```javascript
-{
-  "owner": "scalecube", "repo": "github-gateway", "sha": "0b654e...",
-  "traces": [{
-    "name" : "1",
-    "type" : "scatter",
-    "group": "latency",
-    "x" : [ 1, 2 ],
-    "y" : [ 4085252095, 4146069503]
-  },{
-    "name" : "2",
-    "type" : "scatter",
-    "group": "throughput",
-    "x" : [ 1, 2],
-    "y" : [ 408525209, 414669503]
-  }]
-}
-```
-## Get Trace data
-
-### GET /traces/get/:owner/:repo/:sha
-
-### GET /traces/get/:owner/:repo/:sha/:filter
 
 ### DEPLOY CONTEXT WEBHOOK
 
@@ -93,3 +98,37 @@
   "action_type": "deploy"
 }
 ```
+---
+
+## Add trace data
+
+### POST /traces/add
+
+```javascript
+{
+  "owner": "scalecube", "repo": "github-gateway", "sha": "0b654e...",
+  "traces": [{
+    "name" : "1",
+    "type" : "scatter",
+    "group": "latency",
+    "x" : [ 1, 2 ],
+    "y" : [ 4085252095, 4146069503]
+  },{
+    "name" : "2",
+    "type" : "scatter",
+    "group": "throughput",
+    "x" : [ 1, 2],
+    "y" : [ 408525209, 414669503]
+  }]
+}
+```
+---
+
+## Get Trace data
+
+### GET /traces/get/:owner/:repo/:sha
+
+### GET /traces/get/:owner/:repo/:sha/:filter
+
+---
+
