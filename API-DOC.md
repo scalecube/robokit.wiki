@@ -69,3 +69,27 @@
 ### GET /traces/get/:owner/:repo/:sha
 
 ### GET /traces/get/:owner/:repo/:sha/:filter
+
+### DEPLOY CONTEXT WEBHOOK
+
+```javascript
+{
+  "owner": "scalecube",
+  "repo": "github-gateway",
+  "branch_name": "develop",
+  "sha": "905de160be1c84e65dda76f4aaac557d861a5e4f",
+  "is_pull_request": true,
+  "check_run_name": "Robo-Kit Deploy (pull_request)",
+  "conclusion": "success",
+  "status": "completed",
+  "action": "created",
+  "issue_number": 9,
+  "namespace": "scalecube-github-gateway-develop",
+  "pipeline_callback": "https://scalecube-github-gateway-develop.exchange.om2.com/pipeline/notifications/",
+  "labeled": true,
+  "labels": [
+    "DEPLOY"
+  ],
+  "action_type": "deploy"
+}
+```
