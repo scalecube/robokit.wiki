@@ -44,7 +44,7 @@
 
 ## Status Update
 
-### POST /checks/status/:owner/:repo/:sh
+### POST /checks/status/:owner/:repo/:sha
 
 ```javascript
 {
