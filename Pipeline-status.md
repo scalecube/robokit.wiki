@@ -1,6 +1,6 @@
 ## `left` alignment
 
-<img align="left" width="250" src="https://tinyurl.com/vn4yn8k">
+<img align="left" width="200" src="https://tinyurl.com/vn4yn8k">
 
 Pipeline Stages:
 ```diff
