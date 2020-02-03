@@ -1,17 +1,25 @@
 ## Robo-kit Continues Delivery
 
-<img align="left" width="200" src="https://tinyurl.com/rootojr">
+<img align="left" width="180" src="https://tinyurl.com/rootojr">
 
 <img align="left" width="22" src="https://tinyurl.com/re3r65s"> Deploying...
 
-Deployed ✔️ 
-
-### Pipeline Stages: 
-
----
-
-```diff
-+ 1. Stage 1: Bake helm packages completed: SUCCESS
-  2. Stage 2: Create Namespace completed: IN-PROGRESS 
-- 3. Stage 3: Deploy Kubernetes Environment completed: FAILED
+:black_circle: Details:
 ```
+Namespace: ${namespace}
+branch: ${branch_name}
+sha: ${sha}
+```
+
+Pipeline stages:
+```diff
+> (Trigger) robo-kit pipeline triggered.
+> (Trigger) robo-kit deployment pipeline started  
+> (Trigger) Deploy Kubernetes Environment completed
+> (Deploy)  Baking helm packages completed
+> (Deploy)  Created Namespace completed 
+< (Deploy)  Deploy Kubernetes Environment completed: FAILED
+```
+
+:heavy_check_mark: &nbsp;&nbsp;&nbsp; Deployed!  
+:no_entry_sign: &nbsp;&nbsp;&nbsp; Canceled!
