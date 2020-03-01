@@ -9,19 +9,15 @@
 ### POST /pipeline/notifications/
 ```javascript
 { 
+        "action_type":"deploy",
 	"owner":"scalecube",
 	"repo":"github-gateway",
 	"branch_name":"develop",
 	"sha":"b4c13a4356d495af168069fa6691d871d5f32f65",
 	"is_pull_request":false,
-	"check_run_name":"Robo-Kit Deploy",
-	"conclusion":"success",
-	"status":"completed",
-	"action":"completed",
 	"namespace":"scalecube-github-gateway-develop",
-	"pipeline_callback":"https://scalecube-github-gateway-develop.exchange.om2.com/pipeline/notifications/",
-	"labeled":false,
-	"action_type":"deploy"
+	"labeled":true,
+        "labels":["DEPLOY"]
 }
 ```
 
