@@ -6,21 +6,6 @@
 
 ## Pipeline Notifications
 
-### POST /pipeline/notifications/
-```javascript
-{ 
-        "action_type":"deploy",
-	"owner":"scalecube",
-	"repo":"github-gateway",
-	"branch_name":"develop",
-	"sha":"b4c13a4356d495af168069fa6691d871d5f32f65",
-	"is_pull_request":false,
-	"namespace":"scalecube-github-gateway-develop",
-	"labeled":true,
-        "labels":["DEPLOY"]
-}
-```
-
 ---
 
 ## Create Comment
@@ -83,7 +68,6 @@
   "is_pull_request": true,
   "issue_number": 9,
   "namespace": "scalecube-github-gateway-develop",
-  "pipeline_callback": "https://scalecube-github-gateway-develop.exchange.om2.com/pipeline/notifications/",
   "labeled": true,
   "labels": [
     "DEPLOY"
